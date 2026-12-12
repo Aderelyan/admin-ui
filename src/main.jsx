@@ -7,8 +7,6 @@ import { CounterContextProvider } from "./context/counterContext.jsx";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <CounterContextProvider>
-      <Parent />
-    </CounterContextProvider>
+    <App.jsx />
   </React.StrictMode>,
 );
