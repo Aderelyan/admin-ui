@@ -2,6 +2,7 @@ import React from 'react'
 import LabeledInput from '../Elements/LabeledInput'
 import Checkbox from '../Elements/CheckBox'
 import Button from '../Elements/Button'
+import { Link } from "react-router-dom";
 
 
 function FormSignIn({ onSwitch }) {
@@ -81,13 +82,11 @@ function FormSignIn({ onSwitch }) {
         {/* sign in with google end */}
         {/* link start */}
 <div className="flex justify-center">
-        <button
-          type="button"
-          onClick={onSwitch}
-          className="text-primary text-sm font-bold"
+        <link
+          to="/register" className="text-primary text-sm font-body"
         >
           Create an account
-        </button>
+        </link>
       </div>
 {/* link end */}
     </>

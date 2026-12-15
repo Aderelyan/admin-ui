@@ -92,13 +92,11 @@ function FormSignUp({ onSwitch }) {
 
       <div className="flex justify-center text-sm mb-8">
         <span className="text-gray-500">Already have an account?&nbsp;</span>
-        <button
-          type="button"
-          onClick={onSwitch}
-          className="text-[#20a184] font-bold"
+        <link
+          to="/login" className="text-primary font-body"
         >
           Sign in here
-        </button>
+        </link>
       </div>
     </>
   )

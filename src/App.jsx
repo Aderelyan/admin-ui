@@ -1,18 +1,39 @@
-import { useState } from "react";
-import SignIn from "./pages/SignIn";
-import SignUp from "./pages/SignUp";
+import "./App.css";
+import SignInPage from "./pages/signIn";
+import SignUpPage from "./pages/signUp";
+import errorPage from "./pages/error";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 function App() {
-  const [page, setPage] = useState("signin");
+  const myRouter = createBrowserRouter([
+    {
+      path: "/",
+      element: (
+    				<div className="flex justify-center items-center min-h-screen">
+          <Link to="/login" className="p-2 m-5 bg-primary text-white">
+            Login
+          </Link>
+          |
+          <Link to="/register" className="p-2 m-5 bg-primary text-white">
+            Register
+          </Link>
+        </div>
+      ),
+      errorElement: <errorPage />,
+    },
+    {
+      path: "/login",
+      element: <SignInPage />,
+    },
+    {
+      path: "/register",
+      element: <SignUpPage />,
+    }
+  ]);
 
   return (
     <>
-      {page === "signin" && (
-        <SignIn onSwitch={() => setPage("signup")} />
-      )}
-      {page === "signup" && (
-        <SignUp onSwitch={() => setPage("signin")} />
-      )}
+      <RouterProvider router={myRouter} />
     </>
   );
 }
