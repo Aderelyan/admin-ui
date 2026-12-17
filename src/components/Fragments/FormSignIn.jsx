@@ -82,11 +82,11 @@ function FormSignIn({ onSwitch }) {
         {/* sign in with google end */}
         {/* link start */}
 <div className="flex justify-center">
-        <link
+        <Link
           to="/register" className="text-primary text-sm font-body"
         >
           Create an account
-        </link>
+        </Link>
       </div>
 {/* link end */}
     </>

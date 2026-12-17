@@ -1,6 +1,7 @@
 import React from 'react'
 import LabeledInput from '../Elements/LabeledInput'
 import Button from '../Elements/Button'
+import { Link } from "react-router-dom"
 
 function FormSignUp({ onSwitch }) {
   return (
@@ -92,11 +93,11 @@ function FormSignUp({ onSwitch }) {
 
       <div className="flex justify-center text-sm mb-8">
         <span className="text-gray-500">Already have an account?&nbsp;</span>
-        <link
+        <Link
           to="/login" className="text-primary font-body"
         >
           Sign in here
-        </link>
+        </Link>
       </div>
     </>
   )
